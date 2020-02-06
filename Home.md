@@ -1,4 +1,4 @@
-`<script src='https://cdnjs.cloudflare.com/ajax/libs/tabletop.js/1.5.1/tabletop.min.js'></script>
+<script src='https://cdnjs.cloudflare.com/ajax/libs/tabletop.js/1.5.1/tabletop.min.js'></script>
 <script type='text/javascript'>    
   var publicSpreadsheetUrl = 'https://docs.google.com/spreadsheets/d/1woTRKsaKGr2q_p_dH7b2c9sIoiAB2X8LmRmaU8uo9q0/edit?usp=sharing';
 
@@ -12,4 +12,4 @@
   };
 
   window.addEventListener('DOMContentLoaded', init);
-</script>`
+</script>
